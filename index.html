@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EK Social Hub — Gestão Editorial e Integração Oficial YouTube</title>
+  <meta name="description" content="EK Social Hub é uma plataforma privada de gestão editorial, análise de métricas e publicação oficial para criadores do YouTube via Google OAuth 2.0 e YouTube API Services." />
+  <link rel="icon" type="image/png" href="/logo.png" />
+  <style>
+    :root {
+      --bg: #070b14;
+      --card: #0f172a;
+      --border: rgba(148, 163, 184, 0.22);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --red: #ef4444;
+      --green: #22c55e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top right, #111c36, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 24px 20px 64px; }
+    header {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 16px; padding-bottom: 20px; border-bottom: 1px solid var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand img { width: 44px; height: 44px; border-radius: 10px; }
+    .brand strong { font-size: 1.15rem; display: block; }
+    .brand span { font-size: 0.8rem; color: var(--muted); }
+    nav { display: flex; gap: 18px; font-size: 0.92rem; font-weight: 600; }
+    .hero { padding: 44px 0 28px; }
+    .badge {
+      display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 0.78rem; font-weight: 700;
+      background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(56, 189, 248, 0.35); color: #7dd3fc;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: clamp(1.8rem, 4vw, 2.5rem); line-height: 1.2; margin: 0 0 14px; }
+    .lead { color: var(--muted); font-size: 1.04rem; max-width: 740px; margin: 0 0 22px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 24px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    }
+    .card h2, .card h3 { margin: 0 0 8px; font-size: 1.05rem; }
+    .card p, .card li { color: var(--muted); font-size: 0.92rem; }
+    .card ul { margin: 8px 0 0; padding-left: 18px; }
+    .compliance {
+      margin-top: 28px; padding: 22px; border-radius: 14px;
+      background: rgba(15, 23, 42, 0.88); border: 1px solid rgba(34, 197, 94, 0.35);
+    }
+    .compliance h2 { margin: 0 0 10px; font-size: 1.15rem; color: #86efac; }
+    code {
+      background: rgba(148, 163, 184, 0.14); padding: 2px 6px; border-radius: 5px;
+      font-size: 0.84rem; color: #e2e8f0;
+    }
+    footer {
+      margin-top: 48px; padding-top: 22px; border-top: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px;
+      font-size: 0.85rem; color: var(--muted);
+    }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 16px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <img src="/logo.png" alt="EK Social Hub Logo" />
+        <div>
+          <strong>EK Social Hub</strong>
+          <span>eksocialhub.com.br · Creator Operations &amp; YouTube API Platform</span>
+        </div>
+      </div>
+      <nav>
+        <a href="/">Início / Home</a>
+        <a href="/privacy.html">Política de Privacidade / Privacy Policy</a>
+        <a href="/terms.html">Termos de Serviço / Terms</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <span class="badge">Modular Creator Ecosystem · Official Google OAuth 2.0 &amp; YouTube API Services</span>
+        <h1>EK Social Hub — Plataforma Modular de Gestão, Automação e Ferramentas para Criadores</h1>
+        <p class="lead">
+          O <strong>EK Social Hub</strong> é uma plataforma centralizada e extensível para criadores digitais, projetada para
+          reunir múltiplas ferramentas de produção multimídia, inteligência editorial, automação e integração oficial com
+          redes sociais — começando pela integração oficial com o <strong>YouTube</strong> via
+          <strong>YouTube Data API v3</strong> e <strong>YouTube Analytics API</strong>, com arquitetura preparada para
+          novos módulos e ferramentas futuras sob subdomínios dedicados de <code>eksocialhub.com.br</code>.
+        </p>
+        <p class="lead" style="font-size: 0.95rem;">
+          <em>English Summary:</em> <strong>EK Social Hub</strong> is a modular creator-operated platform combining editorial
+          planning, media validation, analytics, automation tools, and official social media publishing. Its YouTube
+          integration uses official Google OAuth 2.0 and YouTube API Services to display channel analytics/retention and
+          upload creator-approved videos directly to the creator's own YouTube channel.
+        </p>
+      </section>
+
+      <section class="grid">
+        <article class="card">
+          <h3>1. Upload &amp; Publicação Oficial (<code>youtube.upload</code>)</h3>
+          <p>
+            Permite enviar vídeos originais do criador para o seu próprio canal usando o protocolo oficial de upload
+            resumable da YouTube Data API v3, com título, descrição, tags, privacidade e agendamento definidos explicitamente
+            pelo usuário.
+          </p>
+        </article>
+        <article class="card">
+          <h3>2. Identificação do Canal &amp; Catálogo (<code>youtube.readonly</code>)</h3>
+          <p>
+            Lê o perfil do canal conectado, lista de vídeos publicados e metadados básicos para exibir o histórico real
+            e confirmar que cada vídeo foi processado corretamente no YouTube.
+          </p>
+        </article>
+        <article class="card">
+          <h3>3. Métricas &amp; Retenção (<code>yt-analytics.readonly</code>)</h3>
+          <p>
+            Coleta visualizações, tempo de exibição, inscritos, fontes de tráfego e curvas de retenção da YouTube
+            Analytics API exclusivamente para o painel editorial do próprio criador.
+          </p>
+        </article>
+      </section>
+
+      <section class="compliance">
+        <h2>Uso Transparente de Dados Google / Google User Data Disclosure</h2>
+        <ul>
+          <li>
+            O EK Social Hub solicita apenas os três escopos mínimos acima mediante consentimento explícito via
+            <strong>Google OAuth 2.0</strong> e nunca solicita ou armazena a senha da conta Google.
+          </li>
+          <li>
+            Todos os tokens OAuth são armazenados cifrados em repouso (Fernet / AES) em infraestrutura privada do criador,
+            nunca são vendidos, compartilhados com terceiros ou usados para anúncios.
+          </li>
+          <li>
+            O uso e a transferência de informações recebidas das APIs do Google pelo EK Social Hub obedecem rigorosamente à
+            <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">
+              Google API Services User Data Policy
+            </a>, incluindo os requisitos de Uso Limitado (<em>Limited Use</em>).
+          </li>
+          <li>
+            Ao utilizar recursos do YouTube no EK Social Hub, você também concorda com os
+            <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termos de Serviço do YouTube</a>
+            e a <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidade do Google</a>.
+          </li>
+          <li>
+            O usuário pode desconectar sua conta e apagar todos os tokens armazenados imediatamente dentro do painel ou
+            revogar o acesso a qualquer momento em
+            <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Security Settings</a>.
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <div>
+        <strong>EK Social Hub</strong> · Contato / Support:
+        <a href="mailto:emauelsantos8@gmail.com">emauelsantos8@gmail.com</a>
+      </div>
+      <div class="footer-links">
+        <a href="/privacy.html">Política de Privacidade (Privacy Policy)</a>
+        <a href="/terms.html">Termos de Serviço (Terms of Service)</a>
+        <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a>
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
